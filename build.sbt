@@ -28,3 +28,17 @@ assemblyMergeStrategy := {
 }
 
 Global / fileInputExcludeFilter := NothingFilter.toNio
+
+// publish
+organization := "totoro.ocelot"
+
+publishMavenStyle := true
+
+publishTo := Some("lumivoid" at "https://maven.lumivoid.pp.ua/releases")
+
+credentials += Credentials(
+  "Reposilite",
+  "maven.lumivoid.pp.ua",
+  sys.env.getOrElse("MAVEN_USERNAME", ""),
+  sys.env.getOrElse("MAVEN_SECRET", "")
+)

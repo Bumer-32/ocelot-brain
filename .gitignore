@@ -47,3 +47,5 @@ cacerts
 
 # Save files
 /save/
+
+.bsp/
